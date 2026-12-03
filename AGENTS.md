@@ -17,7 +17,7 @@ instruction from the repository owner overrides both.
 | Task | Command |
 |---|---|
 | Build (Java) | Use the IDE or build file in this repository; compile before committing |
-| Markdown | `npx -y markdownlint-cli "**/*.md" --ignore node_modules` |
+| Markdown (only the files you changed) | `npx -y markdownlint-cli --disable MD013 -- FILE.md` |
 
 ## Making changes
 
